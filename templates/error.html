@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ code }} – Error</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <i class="fa-solid fa-folder-open brand-icon"></i>
+        <h1 class="site-title">Download Files</h1>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="error-page">
+      <i class="fa-solid fa-triangle-exclamation error-page-icon"></i>
+      <h2>{{ code }} – Oops!</h2>
+      <p>{{ message }}</p>
+      <a href="/" class="btn btn-primary">
+        <i class="fa-solid fa-house"></i> Go back home
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Personal File Download Server</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download Files</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <!-- Font Awesome for icons (loaded from CDN; works offline too via fallback) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <i class="fa-solid fa-folder-open brand-icon"></i>
+        <h1 class="site-title">Download Files</h1>
+      </div>
+      <button class="btn btn-refresh" id="refreshBtn" title="Refresh file list">
+        <i class="fa-solid fa-rotate-right"></i>
+        <span>Refresh</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="container">
+
+    <!-- Status / info bar -->
+    <div class="info-bar" id="infoBar">
+      <span id="fileCount">Loading files…</span>
+    </div>
+
+    <!-- Alert area (errors / notices) -->
+    <div class="alert alert-error hidden" id="alertBox" role="alert">
+      <i class="fa-solid fa-circle-exclamation"></i>
+      <span id="alertMsg"></span>
+    </div>
+
+    <!-- Loading spinner -->
+    <div class="loading-wrap" id="loadingWrap">
+      <div class="spinner"></div>
+      <p>Fetching files…</p>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state hidden" id="emptyState">
+      <i class="fa-solid fa-box-open empty-icon"></i>
+      <h2>No files available</h2>
+      <p>Place files in the <code>shared_files/</code> folder and click <strong>Refresh</strong>.</p>
+    </div>
+
+    <!-- File grid -->
+    <div class="file-grid" id="fileGrid"></div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>Personal File Download Server &mdash; files served securely from your desktop.</p>
+  </footer>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
